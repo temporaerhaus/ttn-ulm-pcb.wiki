@@ -24,6 +24,7 @@ Möglichst günstig zu werden (aber nicht um jeden Preis) ist eines der Ziele di
 * Platine: Ca. 0,50$ via dirtyPCB, 10x10cm Panel mit 4 Stück pro Panel, Protopack. 
 * Stecker, Pins, etc.: 1$ (grobe Schätzung)
 * Akku: Ca. 5$, je nach Kapazität.
+* Offen: USB UART, Ladelogik
 
 Summe: 15,70$ mit Akku
 
@@ -46,6 +47,17 @@ ESP32 (oder ESP8266 je nach Preis) zusammen mit RFM95.
 * SMA, U.FL und Drahtantenne
 * JST Stecker für Akku (?)
 * Ladelogik (?)
+
+### Preise
+
+* ESP32: Ca. 5$, ESP8266: Ca. 2$
+* RFM95: 7,50$ pro Stück im 2er Pack
+* Platine: Ca. 0,50$ via dirtyPCB, 10x10cm Panel mit 4 Stück pro Panel, Protopack. 
+* Stecker, Pins, etc.: 1$ (grobe Schätzung)
+* Akku: Ca. 5$, je nach Kapazität.
+* Offen: Ladelogik
+
+Summe: 19$ für ESP32, 16$ für ESP8266
 
 ### Todos
 * ?
