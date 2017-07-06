@@ -15,6 +15,18 @@ Günstige Node auf Basis eines Arduino Pro-Mini und RFM95. Einfaches Break-out B
 * USB UART
 * Ladelogik
 
+### Preise
+
+Möglichst günstig zu werden (aber nicht um jeden Preis) ist eines der Ziele dieses Boards. Wenn die Teile via Aliexpress direkt aus China bestellt werden und die Wartezeiten in Kauf genommen werden können, kommt man aktuell auf diese Preise (in Dollar, Stand Juli 2017).
+
+* Aruino Pro-Mini: 1,70$ pro Stück wenn im 5er Pack
+* RFM95: 7,50$ pro Stück im 2er Pack
+* Platine: Ca. 0,50$ via dirtyPCB, 10x10cm Panel mit 4 Stück pro Panel, Protopack. 
+* Stecker, Pins, etc.: 1$ (grobe Schätzung)
+* Akku: Ca. 5$, je nach Kapazität.
+
+Summe: 15,70$ mit Akku
+
 ### Todos
 
 * USB UART
