@@ -34,6 +34,8 @@ Summe: 15,70$ mit Akku
 * Bessere Antennenkombi
 * Ladelogik
 
+### PCB Files
+* Kicad: https://github.com/verschwoerhaus/ttn-ulm-pcb/tree/master/projects/ttnulm
 
 
 ## PCB 2
